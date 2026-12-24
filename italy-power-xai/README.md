@@ -19,3 +19,10 @@ The model mainly uses the evening (hours 19 and 20), when winter days have a cle
 
 ## Data
 [ItalyPowerDemand](https://www.timeseriesclassification.com/description.php?Dataset=ItalyPowerDemand) from the UCR Time Series Archive: 67 training days and 1029 test days, 24 hourly values each. The official split is used. The notebook downloads the data by itself.
+
+## Run it
+With Python:
+```bash
+pip install -r requirements.txt
+jupyter lab italy_power_xai.ipynb
+```
