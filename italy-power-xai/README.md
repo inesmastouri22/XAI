@@ -32,3 +32,8 @@ With Docker (runs the whole notebook and prints the results):
 docker build -t italy-power-xai .
 docker run --rm italy-power-xai
 ```
+
+## Limits
+- Only 67 training days, from one country.
+- Hiding hours can create days that look unrealistic.
+- SHAP explains what the model uses, not what causes the demand.
