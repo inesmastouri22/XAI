@@ -2,6 +2,11 @@
 
 A small explainable AI project on a public benchmark. A model separates winter and summer days in Italy using only the hourly electricity demand. SHAP explains the model, and a simple test checks if the explanation can be trusted.
 
+## Result
+![Trust test](figures/trust_test.png)
+
+Hiding the 3 hours that SHAP calls most important drops the accuracy from **96.8% to 79.1%**. Hiding 3 random hours keeps it at **96.6%** (mean of 50 repeats). So the explanation points to hours that the model really uses.
+
 | | Test accuracy |
 |---|---|
 | Random forest | 96.8% |
