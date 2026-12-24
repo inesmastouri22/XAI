@@ -26,3 +26,9 @@ With Python:
 pip install -r requirements.txt
 jupyter lab italy_power_xai.ipynb
 ```
+
+With Docker (runs the whole notebook and prints the results):
+```bash
+docker build -t italy-power-xai .
+docker run --rm italy-power-xai
+```
